@@ -5,6 +5,22 @@ import { HoloCard } from '../neuro/HoloCard'
 
 const experiences = [
   {
+  "role": "Software Engineering Student",
+  "company": "Instituto Tecnológico de Santo Domingo (INTEC)",
+  "date": "2025 - Present",
+  "location": "Santo Domingo, Dominican Republic",
+  "description": "Currently pursuing a Bachelor's degree in Software Engineering with a focus on modern web technologies and software architecture. Building a strong theoretical foundation in computer science principles while applying them through practical full-stack development projects.",
+  "tech": ["JavaScript", "TypeScript", "React", "Node.js", "Python", "Databases", "Software Architecture"]
+  },
+  {
+  "role": "Full-Stack Development Student",
+  "company": "Instituto Tecnológico de Las Américas (ITLA)",
+  "date": "2021 - Present",
+  "location": "Santo Domingo, Dominican Republic",
+  "description": "Completing technical education in software development with hands-on experience in modern web technologies. Developing production-ready applications using the MERN stack while following industry best practices for code quality and documentation.",
+  "tech": ["JavaScript", "MongoDB", "Express", "React", "Node.js", "Git", "REST APIs", "Responsive Design"]
+  },
+  {
     role: "Full-Stack Developer (Freelance)",
     company: "Independent",
     date: "2023 - Present",
@@ -15,7 +31,7 @@ const experiences = [
   {
     role: "Samsung Trainer",
     company: "Alorica",
-    date: "2022 - 2023",
+    date: "2023 - 2026",
     location: "Santo Domingo, DR",
     description: "Led technical training sessions for new hires, focusing on product knowledge and software troubleshooting. Improved team performance metrics by 15%.",
     tech: ["Communication", "Leadership", "Technical Support"]
@@ -23,7 +39,7 @@ const experiences = [
   {
     role: "Junior Web Developer",
     company: "Personal Projects",
-    date: "2021 - 2022",
+    date: "Current Events",
     location: "Remote",
     description: "Developed various full-stack applications to master the MERN stack. Collaborated with open-source communities to improve code quality and documentation.",
     tech: ["JavaScript", "MongoDB", "Express", "Node.js"]
