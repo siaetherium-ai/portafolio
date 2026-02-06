@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Héctor Méndez | Quantum Full-Stack</title>
+    
+    <!-- Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CDN is kept for rapid prototyping, though moving to local PostCSS is recommended for production -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Space Grotesk', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            },
+            colors: {
+              background: '#0A0A0F',
+              darkMatter: '#0A0A0F',
+              cyan: {
+                400: '#00DBDE',
+                500: '#00B5B8',
+              },
+              purple: {
+                500: '#8B5CF6',
+                600: '#7C3AED',
+              },
+              neon: {
+                green: '#00FF9D',
+                pink: '#FF00FF',
+              }
+            },
+            animation: {
+              'blob': 'blob 10s infinite',
+              'text-gradient': 'text-gradient 5s ease infinite',
+              'pulse-glow': 'pulse-glow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'hologram': 'hologram 3s infinite',
+              'gradient-x': 'gradient-x 15s ease infinite',
+            },
+            keyframes: {
+              blob: {
+                '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                '100%': { transform: 'translate(0px, 0px) scale(1)' },
+              },
+              'text-gradient': {
+                '0%, 100%': { 'background-size': '200% 200%', 'background-position': 'left center' },
+                '50%': { 'background-size': '200% 200%', 'background-position': 'right center' },
+              },
+              'gradient-x': {
+                '0%, 100%': {
+                  'background-size': '200% 200%',
+                  'background-position': 'left center'
+                },
+                '50%': {
+                  'background-size': '200% 200%',
+                  'background-position': 'right center'
+                },
+              },
+              hologram: {
+                '0%, 100%': { opacity: 1 },
+                '50%': { opacity: 0.7 },
+                '52%': { opacity: 0.9 },
+                '54%': { opacity: 0.5 },
+                '56%': { opacity: 1 }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --quantum-blue: linear-gradient(135deg, #00DBDE 0%, #FC00FF 100%);
+        --cyber-purple: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+        --neon-green: #00FF9D;
+        --plasma-pink: #FF00FF;
+        --dark-matter: #0A0A0F;
+        --starlight: #F0F5FF;
+        
+        --glass-ultra: linear-gradient(
+          145deg,
+          rgba(255, 255, 255, 0.15) 0%,
+          rgba(255, 255, 255, 0.05) 100%
+        );
+        --glass-border-ultra: 1px solid rgba(255, 255, 255, 0.3);
+        --glass-shadow-ultra: 
+          0 20px 40px rgba(0, 0, 0, 0.3),
+          0 0 100px rgba(0, 219, 222, 0.1),
+          inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        
+        --perspective-5d: 2000px;
+        --particle-glow: 0 0 20px currentColor;
+      }
+
+      body {
+        background-color: var(--dark-matter);
+        color: var(--starlight);
+        overflow-x: hidden;
+      }
+      
+      ::-webkit-scrollbar { width: 4px; }
+      ::-webkit-scrollbar-track { background: #020617; }
+      ::-webkit-scrollbar-thumb { background: #00DBDE; border-radius: 10px; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "maath/": "https://esm.sh/maath@^0.10.8/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@react-three/fiber": "https://esm.sh/@react-three/fiber@^9.5.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.3",
+    "three": "https://esm.sh/three@^0.182.0",
+    "@react-three/drei": "https://esm.sh/@react-three/drei@^10.7.7",
+    "clsx": "https://esm.sh/clsx@^2.1.1",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@^2.95.2",
+    "framer-motion": "https://esm.sh/framer-motion@^12.33.0",
+    "tailwind-merge": "https://esm.sh/tailwind-merge@^3.4.0",
+    "react-hook-form": "https://esm.sh/react-hook-form@^7.71.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background text-gray-100 antialiased selection:bg-cyan-500/30 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

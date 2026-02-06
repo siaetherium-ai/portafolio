@@ -1,0 +1,5 @@
+{
+  "name": "DevPortfolio",
+  "description": "A professional full-stack portfolio with public sections and a secured admin dashboard using Supabase.",
+  "requestFramePermissions": []
+}
